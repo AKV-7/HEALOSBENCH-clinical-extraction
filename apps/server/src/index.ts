@@ -1,0 +1,1 @@
+   const { strategy = 'zero_shot', model = 'claude-haiku-4-5-20251001', force = false } = body;

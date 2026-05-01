@@ -1,0 +1,26 @@
+{
+  "extends": "@test-evals/config/tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "paths": {
+      "@test-evals/config": ["../packages/config"],
+      "@test-evals/config/*": ["../packages/config/*"],
+      "@test-evals/shared": ["../packages/shared"],
+      "@test-evals/shared/*": ["../packages/shared/*"],
+      "@test-evals/db": ["../packages/db"],
+      "@test-evals/db/*": ["../packages/db/*"],
+      "@test-evals/env": ["../packages/env"],
+      "@test-evals/env/*": ["../packages/env/*"],
+      "@test-evals/llm": ["../packages/llm"],
+      "@test-evals/llm/*": ["../packages/llm/*"],
+      "@test-evals/auth": ["../packages/auth"],
+      "@test-evals/auth/*": ["../packages/auth/*"],
+      "@test-evals/ui": ["../packages/ui"],
+      "@test-evals/ui/*": ["../packages/ui/*"],
+      "@/*": ["./src/*"]
+    },
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx"
+  }
+}
